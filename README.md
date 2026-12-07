@@ -1,16 +1,16 @@
 # JavaScript & Node.js 全栈进阶之路 (jsnodestudy)
 
-> 🚀 从零基础到工程化落地，由浅入深构建现代 JavaScript 与 Node.js 全栈技术体系。
+> 从零基础到工程化落地，由浅入深构建现代 JavaScript 与 Node.js 全栈技术体系。
 
 ---
 
-## 📖 项目简介
+## 项目简介
 
 本项目旨在系统化模拟并记录从零基础起步、逐步进阶至高级架构的 **JavaScript & Node.js** 学习历程。不仅涵盖语言语法与核心运行时机制，更注重工程实践、底层原理剖析（如 V8、libuv 事件循环、Stream 原理）以及企业级服务端开发规范。
 
 ---
 
-## 🗺️ 学习路线图 (Roadmap)
+## 学习路线图 (Roadmap)
 
 ### 阶段一：JavaScript 核心与现代特性 (JavaScript Core)
 * **语言基石**：变量作用域、执行上下文、执行栈、内存管理与垃圾回收（V8 GC）
@@ -64,7 +64,7 @@
 
 ---
 
-## 📂 推荐仓库规划 (Structure)
+## 推荐仓库规划 (Structure)
 
 ```text
 jsnodestudy/
@@ -96,7 +96,7 @@ jsnodestudy/
 
 ---
 
-## 🛠️ 环境准备 (Prerequisites)
+## 环境准备 (Prerequisites)
 
 * **Node.js**: `>= 20.x LTS` (推荐使用 [nvm](https://github.com/nvm-sh/nvm) 管理版本)
 * **包管理器**: `npm` / `pnpm` (推荐 `pnpm`)
@@ -104,6 +104,6 @@ jsnodestudy/
 
 ---
 
-## 📄 开源许可 (License)
+## 开源许可 (License)
 
 本项目基于 [MIT](LICENSE) 协议开源。
