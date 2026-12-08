@@ -13,8 +13,8 @@
 
 | 序号 | 阶段 | 计划课次 | 知识点目录 | 知识点内容 | 状态 | 学习日期 | 产出文件 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 01 | 阶段一：JavaScript 核心与现代特性 | 第1周-第1次 | `01-javascript-core/01-language-foundations` | 语言基石：变量作用域、执行上下文、执行栈、内存管理与垃圾回收（V8 GC） | 未开始 | - | - |
-| 02 | 阶段一：JavaScript 核心与现代特性 | 第1周-第1次 | `01-javascript-core/02-types-and-prototypes` | 类型与对象：原始类型与引用类型、类型转换陷阱、原型链与继承机制 | 未开始 | - | - |
+| 01 | 阶段一：JavaScript 核心与现代特性 | 第1周-第1次 | `01-javascript-core/01-language-foundations` | 语言基石：变量作用域、执行上下文、执行栈、内存管理与垃圾回收（V8 GC） | 已完成 | 2026-12-08 | [README.md](../01-javascript-core/01-language-foundations/README.md), [01-scope-and-context.js](../01-javascript-core/01-language-foundations/01-scope-and-context.js), [02-memory-and-gc.js](../01-javascript-core/01-language-foundations/02-memory-and-gc.js) |
+| 02 | 阶段一：JavaScript 核心与现代特性 | 第1周-第1次 | `01-javascript-core/02-types-and-prototypes` | 类型与对象：原始类型与引用类型、类型转换陷阱、原型链与继承机制 | 已完成 | 2026-12-08 | [README.md](../01-javascript-core/02-types-and-prototypes/README.md), [01-types-and-coercion.js](../01-javascript-core/02-types-and-prototypes/01-types-and-coercion.js), [02-prototype-and-inheritance.js](../01-javascript-core/02-types-and-prototypes/02-prototype-and-inheritance.js) |
 | 03 | 阶段一：JavaScript 核心与现代特性 | 第1周-第2次 | `01-javascript-core/03-scope-and-closure` | 闭包与作用域：词法作用域、自由变量查找、闭包实战场景与内存泄漏排查 | 未开始 | - | - |
 | 04 | 阶段一：JavaScript 核心与现代特性 | 第1周-第2次 | `01-javascript-core/04-es6-plus-features` | ES6+ 进阶：Class、解构赋值、Symbol / Proxy / Reflect、迭代器与生成器（Generator） | 未开始 | - | - |
 | 05 | 阶段一：JavaScript 核心与现代特性 | 第1周-第3次 | `01-javascript-core/05-async-and-promises` | 异步进化论：回调地狱 -> Promise 原理与 A+ 规范实现 -> async/await 协程机制 | 未开始 | - | - |
